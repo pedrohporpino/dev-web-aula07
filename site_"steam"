@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>utopia entertainment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #c0c0c5; 
+        }
+
+        .card-img-top {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .card {
+            border: 2px solid #007bff;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand">Utopia Entertainment</span>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Jogos em Desconto</h1>
+        
+        <div class="row">
+
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card shadow-sm h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHldY9niJdbp-8EdAWZMMPSwfpQSYLVN7FOw&s" class="card-img-top" alt="Elden Ring">
+                    <div class="card-body">
+                        <h5>Elden Ring</h5>
+                        <p class="fw-bold text-primary">126,50$</p>
+                        <p>Um jogo de mundo aberto cheio de inimigos e chefes para serem derrotados.</p>
+                        <button class="btn btn-primary w-100">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card shadow-sm h-100">
+                    <img src="https://cdn.aussui.com/products/cinderia-pc-steam-cd-key_cover_69c15b132d54c.jpg" class="card-img-top" alt="Cinderia">
+                    <div class="card-body">
+                        <h5>Cinderia</h5>
+                        <p class="fw-bold text-success">20,50$</p>
+                        <p>Um Roguelike cheio de história e aventura.</p>
+                        <button class="btn btn-success w-100">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card shadow-sm h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC-7PmEnm6oK-613ujV3tUi_DWsOorscg0PA&s" class="card-img-top" alt="Ender Lilies">
+                    <div class="card-body">
+                        <h5>Ender Lilies</h5>
+                        <p class="fw-bold text-danger">30,50$</p>
+                        <p>Um metroidvania pra quem curte puzzles e batalhas épicas.</p>
+                        <button class="btn btn-danger w-100">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net"></script>
+</body>
+</html>
